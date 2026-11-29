@@ -16,15 +16,15 @@
   },
   "dependencies": {
     "@consyrium/core": "workspace:*",
-    "@electric-sql/pglite": "^0.5.11",
+    "@electric-sql/pglite": "^0.6.0",
     "drizzle-orm": "^0.45.4",
     "jszip": "3.10.2",
     "pg": "^8.23.1",
-    "unpdf": "2.1.0",
+    "unpdf": "2.2.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.11.0",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.20.0"
