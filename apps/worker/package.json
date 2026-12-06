@@ -14,7 +14,7 @@
     "@consyrium/build": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "tsx": "^4.20.0"
   }
 }
