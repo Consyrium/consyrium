@@ -50,9 +50,9 @@
     "package": "pnpm build && vsce package --no-dependencies --out dist/consyrium.vsix"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@types/vscode": "~1.90.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2"
   }
 }
